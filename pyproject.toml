@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artist-redistribution-policy-lab"
+version = "1.0.0"
+description = "A reproducible policy simulation for redistribution under heterogeneous productivity"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Ziyi Zha"}]
+keywords = ["public-economics", "simulation", "inequality", "policy-analysis"]
+
+[project.scripts]
+artist-policy-lab = "policy_lab:main"
+
+[tool.setuptools]
+py-modules = ["policy_lab"]
